@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Fênix | Tabela de Preços 2027</title>
+<meta name="claude:search" content="Aplicativo de consulta de preços de mão de obra para técnicos de instalação: CFTV, alarmes, cerca elétrica, interfones, fibra óptica, redes e Wi-Fi. Busca serviços, escolhe a faixa Mínimo, Médio ou Premium, edita valores, adiciona serviços e monta orçamento para WhatsApp. Visual azul e amarelo da Fênix, menu lateral e cartões.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--az:#041273;--bt:#0076CE;--am:#ffcb00;--bg:#eef2f9;--tx:#0b1230;--mu:#5b6482;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;font:15px/1.4 system-ui,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--tx)}
+#app{display:flex;min-height:100vh}
+nav{width:220px;background:linear-gradient(180deg,#040798,#0076CE);color:#fff;padding:18px 12px;position:sticky;top:0;height:100vh;flex:none;display:flex;flex-direction:column;gap:6px}
+nav h1{font-size:17px;margin:0 6px 14px;line-height:1.2}nav h1 small{display:block;font-weight:400;opacity:.85;font-size:11px;margin-top:2px}
+nav button{background:none;border:0;color:#fff;text-align:left;padding:11px 12px;border-radius:10px;font:inherit;cursor:pointer;display:flex;justify-content:space-between;gap:8px}
+nav button:hover{background:rgba(255,203,0,.28)}nav button.on{background:var(--am);color:var(--az);font-weight:700}
+.bgc{background:#fff;color:var(--az);border-radius:99px;padding:0 8px;font-size:12px}
+main{flex:1;min-width:0;display:flex;flex-direction:column}
+section{display:none;padding:18px;max-width:1100px;width:100%;margin:0 auto;flex:1}section.on{display:block}
+.card{background:#fff;border-radius:14px;padding:14px;box-shadow:0 2px 10px #04127314;margin-bottom:14px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.mu{color:var(--mu);font-size:13px}
+input,select,textarea{font:inherit;color:#000;border:1px solid #c5cde3;border-radius:9px;padding:8px 10px;background:#fff;max-width:100%}
+.btn{background:var(--bt);color:#fff;border:0;border-radius:9px;padding:9px 14px;font:inherit;cursor:pointer;font-weight:600}.btn:hover{background:var(--am);color:var(--az)}.btn.g{background:#e3e9f6;color:var(--az)}.btn.r{background:#c62828;color:#fff}
+.chip{border:1.5px solid var(--bt);color:var(--bt);background:#fff;border-radius:99px;padding:5px 12px;cursor:pointer;font:inherit;font-size:13px}.chip.on{background:var(--bt);color:#fff}
+.chip.f{border-color:var(--am);color:var(--az)}.chip.f.on{background:var(--am);color:var(--az);font-weight:700}
+.tw{overflow-x:auto}table{width:100%;border-collapse:collapse}
+th{background:var(--az);color:#fff;text-align:left;padding:9px;font-size:12px;letter-spacing:.5px;text-transform:uppercase}
+td{padding:8px 9px;border-bottom:1px solid #e6ebf6;vertical-align:middle}td.p{white-space:nowrap;font-weight:700}
+.med{color:var(--az)}.pill{background:var(--am);border-radius:99px;padding:3px 10px}
+input.pi{width:84px;padding:5px}
+.tag{font-size:11px;background:#e3e9f6;border-radius:6px;padding:2px 6px;color:var(--mu)}
+details{margin-bottom:8px}summary{cursor:pointer;font-weight:700;color:var(--az)}
+footer{background:linear-gradient(90deg,#040798,#0076CE);color:#fff;text-align:center;padding:12px;font-size:13px}footer a{color:var(--am);text-decoration:none}
+#sp{position:fixed;inset:0;background:linear-gradient(135deg,#040798,#0076CE);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:99;transition:opacity .4s;text-align:center}
+.bar{width:160px;height:4px;background:#fff3;border-radius:4px;overflow:hidden;margin-top:18px}.bar i{display:block;height:100%;width:0;background:var(--am);animation:ld .8s forwards}@keyframes ld{to{width:100%}}
+#md{position:fixed;inset:0;background:#0008;display:none;align-items:center;justify-content:center;z-index:50;padding:14px}#md>div{background:#fff;border-radius:14px;padding:18px;max-width:420px;width:100%}
+#ts{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(20px + env(safe-area-inset-bottom,0px));background:var(--az);color:#fff;padding:9px 16px;border-radius:99px;opacity:0;transition:opacity .3s;pointer-events:none;z-index:60}
+@media(max-width:800px){#app{flex-direction:column}nav{width:auto;height:auto;position:static;flex-direction:row;overflow-x:auto;padding:10px}nav h1{display:none}nav button{white-space:nowrap}}
+</style></head><body>
+<div id="sp"><div style="font-size:44px;font-weight:900;letter-spacing:3px">FÊNIX</div><div style="font-size:18px;margin-top:6px">Tabela de Preços 2027</div><small style="opacity:.85;margin-top:4px">Fênix Soluções Tecnológicas</small><div class="bar"><i></i></div></div>
+<div id="app">
+<nav><h1>Tabela de Preços 2027<small>Fênix Soluções Tecnológicas</small></h1>
+<button data-v="c" class="on">🔎 Consulta</button>
+<button data-v="o">🧾 Orçamento <span class="bgc" id="bgc">0</span></button>
+<button id="nd" data-v="d">🚗 Deslocamento</button>
+<button id="nt" data-v="t">🛠️ Ferramentas</button>
+<button data-v="s">ℹ️ Sobre</button><button id="nm" style="margin-top:auto"></button></nav>
+<main>
+<div id="bn" class="card" style="display:none;margin:14px 18px 0;background:#fff8d6">⚠️ Faz mais de 7 dias sem backup. Quer fazer uma cópia de segurança agora? <button class="btn" id="by">Fazer backup</button> <button class="btn g" id="bl">Depois</button></div>
+
+<section id="v-c" class="on">
+<div class="card"><div class="row"><input id="q" placeholder="🔎 Buscar serviço…" style="flex:1;min-width:180px"><label id="edl"><input type="checkbox" id="ed"> ✏️ Editar valores</label><button class="btn" id="nw">+ Novo serviço</button></div>
+<div class="row" style="margin-top:10px" id="fx"></div>
+<p class="mu" style="margin:8px 0 0">Mínimo: iniciante, interior ou serviço simples · Médio ★: padrão recomendado · Premium: urgência, estrutura ou serviço complexo. Valores de mão de obra; materiais à parte.</p></div>
+<div class="card tw"><div id="tb"></div><p class="mu" id="cn"></p></div>
+</section>
+
+<section id="v-o">
+<div class="card"><div class="row"><input data-k="cl" placeholder="Cliente" style="flex:1;min-width:150px"><input data-k="lo" placeholder="Local / endereço" style="flex:2;min-width:180px"></div>
+<div class="row" style="margin-top:8px"><input data-k="pr" placeholder="Prazo (ex.: 2 dias úteis)"><input data-k="va" placeholder="Validade (ex.: 7 dias)"></div></div>
+<div class="card tw"><table><thead><tr><th>Serviço</th><th>Qtd</th><th id="thf">Faixa</th><th>Unit.</th><th>Subtotal</th><th></th></tr></thead><tbody id="ot"></tbody></table></div>
+<div class="card"><div class="row" id="ex"><label>Materiais/equip. R$ <input data-k="mt" type="number" min="0" step="any" style="width:110px"></label><label>Deslocamento R$ <input data-k="ds" type="number" min="0" step="any" style="width:110px"></label><label>Desconto R$ <input data-k="dc" type="number" min="0" step="any" style="width:110px"></label></div>
+<h2 id="tt" style="color:var(--az)"></h2>
+<textarea id="ms" rows="10" style="width:100%"></textarea>
+<div class="row" style="margin-top:8px"><button class="btn" id="cpm">📋 Copiar para WhatsApp</button><button class="btn g" id="clr">Limpar orçamento</button><a class="btn" id="wal" target="_blank" rel="noopener" style="display:none;text-decoration:none">📲 Enviar solicitação</a></div>
+<p class="mu">Preço final = mão de obra + adicionais + materiais + impostos. Não some pacote e serviços individuais já incluídos no pacote. Se der desconto, reduza o escopo.</p></div>
+</section>
+
+<section id="v-d">
+<div class="card"><h3 style="margin-top:0">Quanto vale a minha hora</h3><p class="mu">(Quanto quer ganhar + custos) ÷ horas trabalhadas. Conte só as horas realmente produtivas, sem orçamento, compra de material e deslocamento.</p>
+<div class="row"><label>Ganho desejado/mês R$ <input data-d="gm" type="number" min="0" step="any" style="width:110px"></label><label>Custos/mês R$ <input data-d="cs" type="number" min="0" step="any" style="width:110px"></label><label>Horas/dia <input data-d="hd" type="number" min="0" step="any" style="width:80px"></label><label>Dias/mês <input data-d="dd" type="number" min="0" step="any" style="width:80px"></label></div>
+<h3 id="hr" style="color:var(--az)"></h3><button class="btn" id="uh">Usar como valor da minha hora</button></div>
+<div class="card"><h3 style="margin-top:0">Calcular visita e deslocamento</h3>
+<div class="row"><label>Km só de ida <input data-d="ki" type="number" min="0" step="any" style="width:90px"></label><label>Custo por km R$ <input data-d="ch" type="number" min="0" step="any" placeholder="0,90" style="width:90px"></label><label>Valor da hora R$ <input data-d="vh" type="number" min="0" step="any" placeholder="35" style="width:90px"></label><label>Velocidade km/h <input data-d="vm" type="number" min="1" step="any" placeholder="40" style="width:80px"></label></div>
+<div class="row" style="margin-top:8px"><label>Pedágio R$ <input data-d="pd" type="number" min="0" step="any" style="width:90px"></label><label>Estacionamento R$ <input data-d="es" type="number" min="0" step="any" style="width:90px"></label><label>Outros R$ <input data-d="ou" type="number" min="0" step="any" style="width:90px"></label><label>Visita/diagnóstico R$ <input data-d="vt" type="number" min="0" step="any" style="width:90px"></label></div>
+<p><label><input type="checkbox" data-d="tr"> Trânsito pesado (+30% no tempo)</label></p>
+<div id="dr"></div>
+<p><label><input type="checkbox" data-d="ab"> Abater a taxa se o cliente aprovar o serviço</label></p>
+<textarea id="dm" rows="4" style="width:100%"></textarea>
+<div class="row" style="margin-top:8px"><button class="btn" id="dto">➡️ Enviar ao orçamento</button><button class="btn g" id="dcp">📋 Copiar mensagem</button></div>
+<p class="mu">Valores do exemplo do PDF: R$ 0,90 por km e R$ 35 por hora. Troque pelos seus números.</p></div>
+<div class="card"><details><summary>Tabela rápida km × preço</summary><div class="tw" id="dt"></div></details></div>
+</section>
+<section id="v-t">
+<div class="card"><h3 style="margin-top:0">Reajuste geral</h3><p class="mu">Aplica o percentual em todos os serviços e faixas (arredondado). Para reduzir, use valor negativo.</p>
+<div class="row"><input id="ra" type="number" step="any" placeholder="% (ex.: 8)" style="width:120px"><button class="btn" id="rj">Aplicar</button><button class="btn r" id="rst">Restaurar valores originais</button></div></div>
+<div class="card"><h3 style="margin-top:0">Catálogo e autoatendimento do cliente</h3><p class="mu">Link do cliente: o endereço do app com <b>#cliente</b> no final. Na Consulta, marque os serviços ativos no período; o cliente vê só os ativos, em uma faixa de preço, e envia o pedido por WhatsApp.</p>
+<div class="row"><label>Faixa exibida ao cliente <select id="cx"><option value="0">Mínimo</option><option value="1">Médio</option><option value="2">Premium</option></select></label><label>WhatsApp dos pedidos <input id="wa" inputmode="numeric" placeholder="5579999999999" style="width:160px"></label></div>
+<p class="mu">Para valer nos aparelhos dos clientes: toque em Gerar catálogo e salve o texto como <b>fenix-catalogo.json</b> na mesma pasta do index.html (GitHub Pages). Refaça sempre que mudar preços ou serviços ativos.</p>
+<textarea id="cj" rows="3" style="width:100%"></textarea><div class="row" style="margin-top:8px"><button class="btn" id="gc">Gerar catálogo</button><button class="btn g" id="pin">🔑 PIN do técnico</button></div></div>
+<div class="card"><h3 style="margin-top:0">Backup</h3><p class="mu">Gera o texto de backup dos seus valores, serviços novos e orçamento. Guarde-o; para restaurar, cole aqui e toque em Restaurar.</p>
+<textarea id="bj" rows="4" style="width:100%"></textarea><div class="row" style="margin-top:8px"><button class="btn" id="bg1">Gerar backup</button><button class="btn g" id="bg2">Restaurar do texto</button></div></div>
+</section>
+
+<section id="v-s">
+<div class="card"><h3 style="margin-top:0">Fênix | Tabela de Preços 2027 — v1.3</h3><div id="sb" class="mu" style="line-height:1.8"></div></div>
+<div class="card"><details><summary>Qual é a sua faixa?</summary><p>Mínimo ≈ Médio × 0,75 · Premium ≈ Médio × 1,35, arredondados. Escolha pelo escopo, risco, acesso, deslocamento, prazo, garantia e custo real, não só pelo perfil do cliente.</p></details>
+<details><summary>Como usar</summary><p>Encontre o serviço, escolha a faixa, confira a unidade (câmera, ponto, metro, fusão…), some os adicionais, separe mão de obra e materiais e envie o orçamento com o que está incluso e não incluso.</p></details>
+<details><summary>Limites e aviso</summary><p>Valores de referência 2027, sugeridos e arredondados; não existe tabela oficial nacional. Ajuste à sua região e experiência. Não execute trabalho em altura ou elétrico sem treinamento e equipamentos adequados. A garantia comercial não reduz direitos do consumidor.</p></details>
+<p><b>Regra de ouro:</b> não aceite serviço por valor que não pague seu tempo, custos, impostos, ferramentas e responsabilidade.</p></div>
+</section>
+<footer>© <span id="yr"></span> <a href="https://www.instagram.com/fenixsolucoestecnologicas" target="_blank" rel="noopener">Fênix Soluções Tecnológicas</a> · <a href="https://wa.me/5579999680880" target="_blank" rel="noopener">&lt;Cristiano Fênix/&gt;</a></footer>
+</main></div>
+<div id="md"><div id="mdc"></div></div><div id="ts"></div>
+<script>
+const $=i=>document.getElementById(i),K='fenixTP1',VER='v1.3',FN=['Mínimo','Médio','Premium'];
+const CATS={CF:['📹','CFTV'],AL:['🚨','Alarmes'],CE:['⚡','Cerca e concertina'],IN:['📞','Interfones'],FO:['🔆','Fibra óptica'],RE:['📶','Redes e Wi-Fi'],AD:['➕','Adicionais'],PK:['📦','Pacotes']};
+const RAW={
+CF:`Instalar câmera analógica|1h|130|180|240
+Instalar câmera IP|1h30|170|220|300
+Instalar câmera Wi-Fi|1h|110|140|190
+Trocar câmera existente|45min|100|130|180
+Instalar câmera dome|1h|130|170|230
+Instalar câmera bullet|1h|130|170|230
+Instalar câmera PTZ|2h|260|350|470
+Instalar câmera com áudio|1h30|150|200|270
+Instalar câmera com infravermelho|1h|140|180|240
+Instalar câmera em poste|2h|220|300|410
+Instalar DVR 4 canais|1h30|150|200|270
+Instalar DVR 8 canais|2h|190|250|340
+Instalar DVR 16 canais|3h|300|400|540
+Instalar NVR 8 canais|2h|220|290|390
+Instalar NVR 16 canais|3h|300|400|540
+Configurar gravação e HD|1h|100|130|180
+Configurar acesso pelo celular|45min|90|120|160
+Configurar acesso remoto em outro celular|30min|60|80|110
+Passar cabo para câmera|por ponto|80|110|150
+Instalar eletroduto para CFTV|por metro|15|20|30
+Organizar cabeamento de CFTV|1h30|130|170|230
+Trocar fonte de câmera|30min|70|90|120
+Trocar HD de DVR/NVR|1h|110|150|200
+Diagnóstico de falha no CFTV|1h|100|140|190
+Manutenção preventiva do sistema|2h|180|240|320
+Revisão completa de CFTV|3h|260|350|470`,
+AL:`Instalar central de alarme|1h30|170|230|310
+Programar central de alarme|1h|110|150|200
+Instalar sensor infravermelho|40min|80|110|150
+Instalar sensor magnético|30min|70|90|120
+Instalar sensor de barreira|1h30|150|200|270
+Instalar sensor externo|1h|120|160|220
+Instalar sensor de presença sem fio|45min|100|130|180
+Instalar sirene interna|30min|70|90|120
+Instalar sirene externa|45min|90|120|160
+Instalar teclado de alarme|45min|90|120|160
+Instalar receptor sem fio|1h|110|150|200
+Instalar expansor de zonas|1h|130|170|230
+Instalar botão de pânico|30min|70|90|120
+Instalar sensor de abertura|30min|70|90|120
+Instalar sensor de quebra de vidro|45min|90|120|160
+Instalar bateria da central|30min|70|90|120
+Configurar aplicativo do alarme|45min|90|120|160
+Configurar comunicação Wi-Fi/GPRS|1h|110|150|200
+Programar zonas e usuários|1h|110|150|200
+Instalar módulo de comunicação|1h|130|170|230
+Instalar discadora|1h|110|150|200
+Revisar sistema de alarme|1h30|150|200|270
+Identificar falha em zona|1h|100|140|190
+Manutenção preventiva de alarme|2h|180|240|320
+Substituir central de alarme|2h|220|300|410
+Instalar kit residencial de alarme|3h|300|400|540`,
+CE:`Instalar cerca elétrica|por metro|50|60|80
+Instalar concertina simples|por metro|40|50|70
+Instalar concertina dupla clipada|por metro|50|60|80
+Instalar concertina flat|por metro|40|50|70
+Instalar central eletrificadora|1h30|170|230|310
+Substituir central eletrificadora|1h|130|170|230
+Instalar haste de cerca elétrica|unidade|15|20|30
+Substituir haste|unidade|15|20|30
+Instalar isolador|unidade|5|8|12
+Substituir isolador|unidade|5|8|12
+Instalar fio de aço|por metro|5|8|12
+Instalar placa de advertência|unidade|15|20|30
+Instalar aterramento do sistema|1h30|150|200|270
+Instalar bateria da central (cerca)|30min|70|90|120
+Instalar sirene da cerca|45min|90|120|160
+Instalar controle remoto|30min|70|90|120
+Configurar controle remoto|30min|60|80|110
+Instalar chave de segurança|30min|70|90|120
+Instalar sensor de rompimento|1h|110|150|200
+Instalar módulo de alarme integrado|1h|130|170|230
+Localizar fuga de corrente|1h30|150|200|270
+Reparar rompimento de fio|1h|100|130|180
+Revisar eletrificador|1h|100|140|190
+Reapertar e alinhar hastes|por metro|10|15|20
+Manutenção preventiva da cerca|2h|180|240|320
+Revisão completa de concertina|2h|180|240|320`,
+IN:`Instalar interfone residencial|1h30|150|200|270
+Trocar aparelho de interfone|45min|90|120|160
+Instalar porteiro eletrônico|1h30|150|200|270
+Instalar vídeo-porteiro|2h|190|250|340
+Trocar vídeo-porteiro|1h30|170|230|310
+Instalar módulo externo|1h|110|150|200
+Instalar monitor interno|1h|110|150|200
+Instalar fechadura elétrica|1h|110|150|200
+Instalar fechadura eletroímã|1h30|170|230|310
+Instalar fonte de alimentação|45min|90|120|160
+Instalar botoeira de saída|30min|70|90|120
+Instalar acionador de portão|45min|90|120|160
+Instalar extensão de interfone|1h|100|130|180
+Instalar ponto adicional|1h|100|130|180
+Passar cabo de interfone|por metro|5|8|12
+Instalar tubulação de interfone|por metro|15|20|30
+Programar vídeo-porteiro|45min|90|120|160
+Configurar abertura pelo celular|1h|110|150|200
+Configurar controle de acesso|1h|130|170|230
+Instalar leitor de proximidade|1h|130|170|230
+Instalar fechadura digital|1h30|170|230|310
+Reparar interfone sem áudio|1h|100|130|180
+Reparar falha de abertura|1h|100|140|190
+Manutenção de vídeo-porteiro|1h30|150|200|270
+Instalar central de interfonia|2h|190|250|340
+Instalar sistema de interfonia coletiva|4h|450|600|810`,
+FO:`Fusão de fibra óptica avulsa|por fusão|20|30|40
+Fusão em CTO|por fusão|20|30|40
+Fusão em CEO|por fusão|30|40|50
+Fusão em DIO|por fusão|30|40|50
+Conectorização fast connector|por unidade|20|30|40
+Conectorização de pigtail|por unidade|20|30|40
+Emenda mecânica|por emenda|20|30|40
+Preparação e decapagem de cabo|por cabo|20|30|40
+Instalação de CTO|unidade|80|110|150
+Instalação de CEO|unidade|100|140|190
+Montagem de CEO até 12 fibras|unidade|140|190|260
+Montagem de CEO até 24 fibras|unidade|220|300|410
+Instalação de DIO|unidade|190|250|340
+Organização de DIO|unidade|110|150|200
+Instalação de splitter|unidade|70|90|120
+Lançamento de cabo drop|por metro|2|3|4
+Lançamento de cabo óptico aéreo|por metro|3|5|7
+Passagem de fibra em tubulação|por metro|3|5|7
+Instalação de ONU/ONT|unidade|70|90|120
+Configuração de ONU/ONT|unidade|70|90|120
+Teste de potência óptica|ponto|50|70|100
+Teste e diagnóstico com OTDR|trecho|150|200|270
+Identificação de rompimento|serviço|110|150|200
+Reparo de rompimento óptico|serviço|170|230|310
+Reentrada e organização de CEO|unidade|100|140|190
+Manutenção de rede óptica|serviço|220|300|410`,
+RE:`Instalar ponto de rede RJ45|1h|110|150|200
+Instalar ponto de rede adicional|45min|90|120|160
+Passar cabo de rede|por metro|3|5|7
+Crimpar cabo de rede|por ponta|15|20|30
+Montar cabo patch cord|unidade|15|20|30
+Instalar tomada RJ45|unidade|30|40|50
+Instalar keystone|unidade|30|40|50
+Instalar canaleta para rede|por metro|10|15|20
+Instalar eletroduto para rede|por metro|15|20|30
+Instalar switch de rede|unidade|80|110|150
+Configurar switch gerenciável|unidade|150|200|270
+Instalar roteador|unidade|70|90|120
+Configurar roteador|unidade|80|110|150
+Instalar repetidor Wi-Fi|unidade|70|90|120
+Configurar repetidor Wi-Fi|unidade|70|90|120
+Instalar Access Point|unidade|100|130|180
+Configurar Access Point|unidade|90|120|160
+Instalar sistema Wi-Fi Mesh|por kit|190|250|340
+Configurar Wi-Fi Mesh|por kit|150|200|270
+Configurar rede para câmeras IP|serviço|150|200|270
+Organizar rack de rede pequeno|serviço|190|250|340
+Organizar rack de rede médio|serviço|300|400|540
+Instalar patch panel|unidade|100|130|180
+Certificar ponto de rede|ponto|50|70|100
+Diagnosticar falha de rede|serviço|100|140|190
+Configurar rede empresarial|serviço|300|400|540`,
+AD:`Visita técnica simples|visita|60|80|110
+Visita com diagnóstico|visita|90|120|160
+Deslocamento|por km rodado|2|3|4
+Serviço em escada alta|adicional|50|70|100
+Serviço em telhado|adicional|80|110|150
+Trabalho em altura especial|adicional|150|200|270
+Atendimento urgente|adicional|80|120|160
+Atendimento noturno|adicional|60|90|120
+Sábado|adicional|50|70|100
+Domingo|adicional|100|140|190
+Feriado|adicional|120|160|220
+Ferramentas especiais|adicional|40|60|80
+Garantia estendida de mão de obra|por período|50|80|110
+Hora técnica adicional|por hora|60|80|110`,
+PK:`Kit 2 câmeras instalado|pacote|300|400|540
+Kit 4 câmeras + DVR|pacote|600|800|1080
+Kit 8 câmeras + DVR|pacote|1000|1400|1890
+Kit 16 câmeras + DVR|pacote|1800|2400|3240
+CFTV IP com 4 câmeras|pacote|800|1100|1490
+CFTV IP com 8 câmeras|pacote|1400|1900|2570
+Alarme residencial básico|pacote|300|400|540
+Alarme residencial completo|pacote|500|700|950
+Alarme comercial|pacote|900|1200|1620
+Cerca elétrica residencial até 30 m|pacote|750|1000|1350
+Cerca elétrica residencial até 50 m|pacote|1100|1500|2030
+Concertina até 30 m|pacote|750|1000|1350
+Interfone com fechadura elétrica|pacote|250|350|470
+Vídeo-porteiro completo|pacote|300|400|540
+Wi-Fi Mesh para casa toda|pacote|250|350|470
+Rede residencial com 4 pontos|pacote|450|600|810
+Rede empresarial com 8 pontos|pacote|1100|1500|2030
+Rack pequeno organizado|pacote|450|600|810`};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fm=v=>'R$ '+(+v).toLocaleString('pt-BR',{maximumFractionDigits:2}),fm2=v=>'R$ '+(+v).toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2});
+const nz=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(),rd=v=>v>=30?Math.round(v/10)*10:Math.round(v);
+const tc=s=>s.trim().split(/\s+/).map((w,i)=>w===w.toUpperCase()&&w.length>1?w:(i&&/^(de|da|do|das|dos|e|em|para|com|a|o|por|sem|até|na|no|ao)$/i.test(w)?w.toLowerCase():w[0].toUpperCase()+w.slice(1).toLowerCase())).join(' ');
+const dt=t=>new Date(t).toLocaleString('pt-BR');
+let S={ov:{},cu:[],ct:[],f:{},d:{},off:{},sc:{},bk:0,ac:0},items=[],F=[1],O='',O2='',Q='',E=false,CLI=false,PREV=false,CAT=null,Dt=null;
+try{Object.assign(S,JSON.parse(localStorage.getItem(K)||'{}'))}catch(e){}
+const sv=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+const now=Date.now();S.ac=(S.ac||0)+1;S.fa=S.fa||now;if(S.v!==VER){S.v=VER;S.vi=now}sv();
+function toast(t){const e=$('ts');e.textContent=t;e.style.opacity=1;clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.opacity=0,1800)}
+function build(){items=[];for(const c in RAW)RAW[c].split('\n').forEach((l,i)=>{const[n,u,a,b,d]=l.split('|');items.push({id:c+i,c,n,u,p:[+a,+b,+d]})});Dt.cu.forEach(o=>items.push({...o,cu:1}));items.forEach(o=>{if(Dt.ov[o.id])o.p=Dt.ov[o.id].slice()})}
+function render(){
+$('fx').innerHTML=CLI?'':FN.map((n,i)=>`<button class="chip f ${F.includes(i)?'on':''}" data-f="${i}">${n}${i==1?' ★':''}</button>`).join('')+`<button class="chip f ${F.length==3?'on':''}" data-f="a">Todas as faixas</button>`;
+const Fv=CLI?[cxi()]:F,Ee=!CLI&&E,sq=!!Q.trim(),rows=items.filter(o=>nz(o.n).includes(nz(Q))&&(!CLI||!Dt.off[o.id]));
+const rowH=o=>{const ina=!CLI&&Dt.off[o.id];return `<tr${ina?' style="opacity:.5"':''}>${CLI?'':`<td><input type="checkbox" data-on="${o.id}" ${ina?'':'checked'} title="Serviço ativo no período"></td>`}<td>${esc(o.n)} ${o.cu?'<span class="tag">novo</span>':''}</td><td>${esc(o.u)}</td>${Fv.map(i=>`<td class="p ${i==1?'med':''}">${Ee?`<input class="pi" type="number" min="0" step="any" data-id="${o.id}" data-i="${i}" value="${o.p[i]}">`:i==1?`<span class="pill">${fm(o.p[i])}</span>`:fm(o.p[i])}</td>`).join('')}<td style="white-space:nowrap"><button class="btn g" data-add="${o.id}" title="Adicionar ao orçamento">＋</button>${Ee?` <button class="btn g" data-mv="${o.id}" title="Mover de subcategoria">⇄</button>`:''}${Ee&&S.ov[o.id]?` <button class="btn g" data-rs="${o.id}" title="Restaurar valor original">↺</button>`:''}${Ee&&o.cu?` <button class="btn r" data-dl="${o.id}">🗑</button>`:''}</td></tr>`};
+const tbl=r=>`<div class="tw"><table><tr>${CLI?'':'<th>Ativo</th>'}<th>Serviço</th><th>Tempo/Unid.</th>${Fv.map(i=>`<th>${CLI?'Valor (mão de obra)':FN[i]}</th>`).join('')}<th></th></tr>${r.map(rowH).join('')}</table></div>`;
+const act=r=>[r.every(o=>!Dt.off[o.id]),r.some(o=>!Dt.off[o.id]),r.filter(o=>!Dt.off[o.id]).length];
+$('tb').innerHTML=Object.entries(CATS).map(([k,v])=>{const r=rows.filter(o=>o.c==k);if(!r.length)return '';const op=sq||O==k,[al,so,na]=act(r),subs=[...new Set(r.map(o=>sb(o)||'Geral'))];let body='';
+if(op)body=subs.length==1?tbl(r):subs.map(sn=>{const rs=r.filter(o=>(sb(o)||'Geral')==sn),key=k+'|'+sn,o2=sq||O2==key,[a2,s2,n2]=act(rs);return `<div style="border-top:1px solid #dbe2f2">${bar(`sa="${esc(key)}"`,esc(sn),CLI?rs.length:n2+'/'+rs.length,o2,esc(key),a2,s2,1)}${o2?tbl(rs):''}</div>`}).join('');
+return `<div style="border:1px solid #dbe2f2;border-radius:12px;margin-bottom:8px;overflow:hidden">${bar(`ac="${k}"`,v[0]+' '+v[1],CLI?r.length:na+'/'+r.length,op,k,al,so,0)}${body}</div>`}).join('')||'<p class="mu">Nenhum serviço encontrado.</p>';
+document.querySelectorAll('[data-part="1"]').forEach(c=>c.indeterminate=true);
+$('cn').textContent=rows.length+' serviço(s) · toque numa categoria para abrir'}
+function ro(){let sub=0;const L=S.ct.map(c=>({c,o:items.find(i=>i.id==c.id)})).filter(x=>x.o&&(!CLI||!Dt.off[x.o.id])),fi=c=>CLI?cxi():c.f;
+$('ot').innerHTML=L.length?L.map(({c,o})=>{const t=o.p[fi(c)]*c.q;sub+=t;return `<tr><td>${esc(o.n)}<br><span class="tag">${esc(o.u)}</span></td><td><input type="number" min="1" style="width:64px" data-q="${o.id}" value="${c.q}"></td>${CLI?'':`<td><select data-ff="${o.id}">${FN.map((n,i)=>`<option value="${i}" ${i==c.f?'selected':''}>${n}</option>`).join('')}</select></td>`}<td class="p">${fm(o.p[fi(c)])}</td><td class="p">${fm2(t)}</td><td><button class="btn g" data-rm="${o.id}">✕</button></td></tr>`}).join(''):'<tr><td colspan="6" class="mu">Nenhum item. Use ＋ na Consulta para adicionar serviços.</td></tr>';
+const g=k=>CLI?0:+S.f[k]||0,tot=Math.max(0,sub+g('mt')+g('ds')-g('dc'));
+$('tt').textContent='Total: '+fm2(tot);
+$('ms').value=L.length?(CLI?`Olá! ${S.f.cl?'Sou '+S.f.cl.toUpperCase()+' e gostaria':'Gostaria'} de solicitar um orçamento${S.f.lo?' para '+S.f.lo:''}:\n\n`:`Olá${S.f.cl?', '+S.f.cl.toUpperCase():''}! Segue o orçamento${S.f.lo?' para '+S.f.lo:''}:\n\n`)+L.map(({c,o})=>`• ${c.q}× ${o.n} — ${fm2(o.p[fi(c)]*c.q)}`).join('\n')+`\n\nMão de obra: ${fm2(sub)}`+(g('mt')?`\nMateriais/equipamentos: ${fm2(g('mt'))}`:'')+(g('ds')?`\nDeslocamento: ${fm2(g('ds'))}`:'')+(g('dc')?`\nDesconto: -${fm2(g('dc'))}`:'')+`\n*Total: ${fm2(tot)}*`+(S.f.pr?`\nPrazo: ${S.f.pr}`:'')+(S.f.va?`\nValidade: ${S.f.va}`:'')+(CLI?`\n\nValores estimados de mão de obra; confirmo escopo e materiais após avaliação.`:`\n\nEscopo, garantia e condições registrados por escrito.\nFênix Soluções Tecnológicas`):'';
+const w=$('wal'),n=String(Dt.wa||'').replace(/\D/g,'');w.style.display=CLI&&n&&L.length?'':'none';w.href='https://wa.me/'+n+'?text='+encodeURIComponent($('ms').value);
+$('bgc').textContent=S.ct.length}
+const upd=()=>{render();ro()};
+function go(v){document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id=='v-'+v));document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.v==v));scrollTo(0,0)}
+const modal=h=>{$('mdc').innerHTML=h;$('md').style.display='flex'},hide=()=>$('md').style.display='none';
+function cf(m,cb){modal(`<p>${m}</p><p>Digite <b>APAGAR</b> para confirmar:</p><input id="cw" style="width:100%"><p class="row"><button class="btn r" id="cy">Confirmar</button><button class="btn g" id="nx">Cancelar</button></p>`);$('nx').onclick=hide;$('cy').onclick=()=>{if($('cw').value.trim().toUpperCase()=='APAGAR'){hide();cb()}else $('cw').style.borderColor='red'}}
+async function cp(t,el){try{await navigator.clipboard.writeText(t);toast('Copiado!')}catch(e){el.select();try{document.execCommand('copy')}catch(x){}toast('Texto selecionado — copie')}}
+document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;const d=t.dataset;
+if(d.v)go(d.v);
+else if(d.f){const i=+d.f;F=d.f=='a'?[0,1,2]:F.includes(i)?(F.length>1?F.filter(x=>x!==i):F):[...F,i].sort();render()}
+else if(d.ac){O=O==d.ac?'':d.ac;O2='';render()}else if(d.sa){O2=O2==d.sa?'':d.sa;render()}else if(d.mv)mover(d.mv)
+else if(d.add){const x=S.ct.find(c=>c.id==d.add);x?x.q++:S.ct.push({id:d.add,q:1,f:F.length==1?F[0]:1});sv();ro();toast('Adicionado ao orçamento')}
+else if(d.rs){delete S.ov[d.rs];sv();build();upd()}
+else if(d.dl){cf('Apagar este serviço?',()=>{S.cu=S.cu.filter(x=>x.id!=d.dl);delete S.ov[d.dl];S.ct=S.ct.filter(x=>x.id!=d.dl);sv();build();upd()})}
+else if(d.rm){S.ct=S.ct.filter(x=>x.id!=d.rm);sv();ro()}});
+document.addEventListener('input',e=>{const t=e.target;if(t.dataset.k){S.f[t.dataset.k]=t.value;sv();ro()}else if(t.id=='q'){Q=t.value;render()}});
+document.addEventListener('change',e=>{const t=e.target,d=t.dataset;
+if(d.id){const o=items.find(i=>i.id==d.id),p=o.p.slice();p[+d.i]=Math.max(0,parseFloat(t.value)||0);S.ov[d.id]=p;sv();build();upd()}
+else if(d.q){S.ct.find(x=>x.id==d.q).q=Math.max(1,parseInt(t.value)||1);sv();ro()}
+else if(d.ff){S.ct.find(x=>x.id==d.ff).f=+t.value;sv();ro()}
+else if(d.on){t.checked?delete S.off[d.on]:S.off[d.on]=1;sv();upd()}
+else if(d.tg){const[k,sn]=d.tg.split('|');items.filter(o=>o.c==k&&(sn==null||(sb(o)||'Geral')==sn)).forEach(o=>{t.checked?delete S.off[o.id]:S.off[o.id]=1});sv();upd()}
+else if(t.id=='ed'){E=t.checked;render()}});
+const subsOf=k=>[...new Set(items.filter(o=>o.c==k).map(o=>sb(o)).filter(Boolean))],dl=k=>subsOf(k).map(x=>`<option value="${esc(x)}">`).join(''),pick=(k,b)=>{b=b.replace(/\|/g,'-').trim();const ex=subsOf(k).find(x=>nz(x)==nz(b));return b?(ex||tc(b)):''};
+$('nw').onclick=()=>{modal(`<h3 style="margin-top:0">Novo serviço</h3><p><select id="nc" style="width:100%">${Object.entries(CATS).map(([k,v])=>`<option value="${k}">${v[0]} ${v[1]}</option>`).join('')}</select></p><p><input id="nb" list="dl" placeholder="Subcategoria (opcional, nova ou existente)" style="width:100%"><datalist id="dl">${dl('CF')}</datalist></p><p><input id="nn" placeholder="Nome do serviço" style="width:100%"></p><p><input id="nu" placeholder="Tempo ou unidade (ex.: 1h, por metro)" style="width:100%"></p><div class="row"><input id="n0" type="number" placeholder="Mínimo" style="width:100px"><input id="n1" type="number" placeholder="Médio *" style="width:100px"><input id="n2" type="number" placeholder="Premium" style="width:100px"></div><p class="mu">Informe ao menos o Médio; Mínimo (×0,75) e Premium (×1,35) são calculados se ficarem vazios.</p><p class="row"><button class="btn" id="ns">Salvar</button><button class="btn g" id="nx">Cancelar</button></p>`);
+$('nc').onchange=()=>$('dl').innerHTML=dl($('nc').value);$('nx').onclick=hide;$('ns').onclick=()=>{const n=$('nn').value.trim(),p=[0,1,2].map(i=>parseFloat($('n'+i).value)||0),c=$('nc').value;if(!n)return toast('Informe o nome');if(!p[1])return toast('Informe o valor Médio');if(!p[0])p[0]=rd(p[1]*.75);if(!p[2])p[2]=rd(p[1]*1.35);const id='X'+Date.now(),b=pick(c,$('nb').value);S.cu.push({id,c,n:tc(n),u:$('nu').value.trim()||'serviço',p});if(b)S.sc[id]=b;sv();build();upd();hide();toast('Serviço adicionado')}};
+$('cpm').onclick=()=>cp($('ms').value,$('ms'));
+$('clr').onclick=()=>cf('Limpar todos os itens do orçamento?',()=>{S.ct=[];S.f={};sv();fillF();ro()});
+$('rj').onclick=()=>{const p=parseFloat($('ra').value);if(isNaN(p))return toast('Informe o percentual');items.forEach(o=>S.ov[o.id]=o.p.map(v=>rd(v*(1+p/100))));sv();build();upd();toast('Reajuste de '+p+'% aplicado')};
+$('rst').onclick=()=>cf('Restaurar todos os valores originais da tabela?',()=>{S.ov={};sv();build();upd()});
+$('bg1').onclick=()=>{const j=JSON.stringify({v:VER,ov:S.ov,cu:S.cu,ct:S.ct,f:S.f,d:S.d,off:S.off,sc:S.sc,cx:S.cx,wa:S.wa});$('bj').value=j;S.bk=Date.now();sv();try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([j],{type:'application/json'}));a.download='fenix-tabela-de-precos-backup.json';a.click()}catch(e){}cp(j,$('bj'));$('bn').style.display='none'};
+$('bg2').onclick=()=>{try{const o=JSON.parse($('bj').value);if(!o.ov)throw 0;S.ov=o.ov;S.cu=o.cu||[];S.ct=o.ct||[];S.f=o.f||{};S.d=o.d||{};S.off=o.off||{};S.sc=o.sc||{};S.cx=o.cx;S.wa=o.wa;sv();build();upd();fillF();fillD();cd();toast('Backup restaurado')}catch(e){toast('Texto de backup inválido')}};
+$('by').onclick=()=>{go('t');$('bg1').click()};$('bl').onclick=()=>$('bn').style.display='none';
+function fillF(){document.querySelectorAll('[data-k]').forEach(i=>i.value=S.f[i.dataset.k]||'')}
+$('yr').textContent=new Date().getFullYear();
+$('sb').innerHTML=`Início do projeto: <b>15/12/2026</b><br>Primeiro acesso neste aparelho: <b>${dt(S.fa)}</b><br>Acessos: <b>${S.ac}</b><br>Última atualização: <b>Fênix Tabela de Preços ${VER} instalada em ${dt(S.vi)}</b><br>Base: Tabela de Preços 2027 do Técnico de Instalação (mais de 150 serviços, valores de mão de obra).`;
+CLI=location.hash=='#cliente'||!!S.pin;Dt=S;if(!CLI&&now-(S.bk||S.fa)>7*864e5)$('bn').style.display='block';
+let DR=0;
+const hrv=()=>{const g=k=>parseFloat(S.d[k])||0;return (g('gm')+g('cs'))/(g('hd')*g('dd'))};
+const fillD=()=>document.querySelectorAll('[data-d]').forEach(i=>{const v=S.d[i.dataset.d];if(i.type=='checkbox')i.checked=!!v;else i.value=v==null?'':v});
+function cd(){const g=(k,d)=>{const v=parseFloat(S.d[k]);return isNaN(v)?d:v},ch=g('ch',.9),vh=g('vh',35),vm=g('vm',40)||40,m=S.d.tr?1.3:1,ki=g('ki',0)*2,tm=ki/vm,vc=ki*ch,tp=tm*vh*m,ex=g('pd',0)+g('es',0)+g('ou',0)+g('vt',0),tot=vc+tp+ex;DR=Math.ceil(tot/5)*5;
+$('dr').innerHTML=`<table><tr><td>Veículo (${ki} km × ${fm2(ch)})</td><td class="p">${fm2(vc)}</td></tr><tr><td>Tempo (${tm.toFixed(2).replace('.',',')} h × ${fm2(vh)}${S.d.tr?' +30%':''})</td><td class="p">${fm2(tp)}</td></tr><tr><td>Pedágio, estacionamento, outros e visita</td><td class="p">${fm2(ex)}</td></tr><tr><th>Total da visita</th><th>${fm2(tot)}</th></tr></table><p><b>Sugestão arredondada: <span class="pill">${fm2(DR)}</span></b></p>`;
+const h=hrv();$('hr').textContent='Sua hora: '+(isFinite(h)&&h>0?fm2(h):'preencha os campos');
+$('dm').value=`Para a visita em ${S.f.lo||'[endereço]'}, a taxa fica em ${fm2(DR)}, considerando deslocamento e avaliação inicial. O valor ${S.d.ab?'será':'não será'} abatido caso aprove o serviço. Qualquer peça ou reparo adicional será informado antes da execução.`;
+$('dt').innerHTML='<table><tr><th>Ida</th><th>Veículo (ida+volta)</th><th>Tempo (ida+volta)</th><th>Cobrar</th></tr>'+[5,10,15,20,30,40,50,60,80,100].map(k=>{const a=2*k*ch,b=2*k/vm*vh*m;return `<tr><td>${k} km</td><td>${fm2(a)}</td><td>${fm2(b)}</td><td class="p">${fm2(a+b)}</td></tr>`}).join('')+'</table>'}
+document.addEventListener('input',e=>{const t=e.target,k=t.dataset.d;if(k){S.d[k]=t.type=='checkbox'?(t.checked?'1':''):t.value;sv();cd()}});
+$('uh').onclick=()=>{const h=hrv();if(!isFinite(h)||h<=0)return toast('Preencha os campos da sua hora');S.d.vh=h.toFixed(2);sv();fillD();cd();toast('Valor da hora atualizado')};
+$('dto').onclick=()=>{if(!DR)return toast('Informe os km da visita');S.f.ds=String(DR);sv();fillF();ro();toast('Deslocamento enviado ao orçamento');go('o')};
+$('dcp').onclick=()=>cp($('dm').value,$('dm'));
+const dsub=o=>{const n=o.n;if(o.c=='AD'||o.c=='PK')return '';if(/Configur|Program/.test(n))return 'Configuração';if(/Manuten|Revis|Diagn|Repar|Identific|Localiz|Teste|Certific|Reaperta/.test(n))return 'Manutenção e diagnóstico';if(o.c=='CF'){if(/câmera/.test(n))return 'Câmeras';if(/DVR|NVR|HD/.test(n))return 'Gravadores e HD'}return 'Instalação'},
+sb=o=>{const v=Dt.sc[o.id];return v!=null?v:dsub(o)},cxi=()=>Dt.cx==null?1:+Dt.cx,hs=p=>{let h=5381;for(const c of p)h=((h<<5)+h+c.charCodeAt(0))>>>0;return h};
+const bar=(a,l,n,op,tg,all,some,lv)=>`<div style="display:flex;align-items:center;gap:8px;padding:0 12px;background:${lv?(op?'#fff3b0':'#e8eefb'):(op?'var(--am)':'linear-gradient(90deg,#040798,#0076CE)')};color:${lv||op?'var(--az)':'#fff'}">${CLI?'':`<input type="checkbox" data-tg="${tg}" data-part="${some&&!all?1:0}" ${all?'checked':''} title="Ativar/desativar todos">`}<button data-${a} style="flex:1;display:flex;justify-content:space-between;gap:8px;padding:${lv?10:13}px 0;border:0;background:none;color:inherit;font:inherit;font-weight:700;cursor:pointer;text-align:left"><span>${l}</span><span><span class="pill" style="background:#fff;color:var(--az);font-size:12px">${n}</span> ${op?'▲':'▼'}</span></button></div>`;
+function mover(id){const o=items.find(i=>i.id==id);modal(`<h3 style="margin-top:0">Mover para subcategoria</h3><p class="mu">${esc(o.n)}</p><input id="nb" list="dl" value="${esc(sb(o))}" style="width:100%"><datalist id="dl">${dl(o.c)}</datalist><p class="mu">Deixe vazio para "Geral".</p><p class="row"><button class="btn" id="ns">Salvar</button><button class="btn g" id="nx">Cancelar</button></p>`);$('nx').onclick=hide;$('ns').onclick=()=>{S.sc[id]=pick(o.c,$('nb').value);sv();hide();render()}}
+function applyMode(){Dt=CLI&&CAT&&!PREV?CAT:S;['nd','nt','nw','edl','ex','thf'].forEach(i=>$(i).style.display=CLI?'none':'');$('nm').textContent=CLI?'🔒 Área do técnico':'👁️ Ver como cliente';if(CLI){$('bn').style.display='none';if($('v-d').classList.contains('on')||$('v-t').classList.contains('on'))go('c')}}
+const enter=()=>{hide();CLI=false;PREV=false;applyMode();build();upd();toast('Modo técnico')};
+function unlock(){const nw=!S.pin;modal(`<h3 style="margin-top:0">${nw?'Criar PIN do técnico':'Área do técnico'}</h3><p class="mu">${nw?'4 a 8 números. O PIN protege o modo técnico (preços, ativação de serviços e ferramentas) neste aparelho.':'Digite o PIN para entrar.'}</p><input id="p1" type="password" inputmode="numeric" maxlength="8" style="width:100%"><p class="row"><button class="btn" id="pk">Entrar</button><button class="btn g" id="nx">Cancelar</button></p>`);$('nx').onclick=hide;$('pk').onclick=()=>{const p=$('p1').value;if(nw){if(!/^\d{4,8}$/.test(p))return toast('Use de 4 a 8 números');S.pin=hs(p);sv();enter()}else if(hs(p)==S.pin)enter();else $('p1').style.borderColor='red'}}
+$('nm').onclick=()=>{if(CLI)unlock();else{CLI=true;PREV=true;applyMode();build();upd();go('c');toast('Visão do cliente')}};
+$('pin').onclick=()=>{modal(`<h3 style="margin-top:0">${S.pin?'Alterar':'Criar'} PIN do técnico</h3>${S.pin?'<input id="p0" type="password" inputmode="numeric" maxlength="8" placeholder="PIN atual" style="width:100%;margin-bottom:8px">':''}<input id="p1" type="password" inputmode="numeric" maxlength="8" placeholder="Novo PIN (4 a 8 números)" style="width:100%"><p class="row"><button class="btn" id="pk">Salvar</button><button class="btn g" id="nx">Cancelar</button></p>`);$('nx').onclick=hide;$('pk').onclick=()=>{if(S.pin&&hs($('p0').value)!=S.pin)return toast('PIN atual incorreto');const p=$('p1').value;if(!/^\d{4,8}$/.test(p))return toast('Use de 4 a 8 números');S.pin=hs(p);sv();hide();toast('PIN salvo')}};
+$('cx').value=S.cx==null?1:S.cx;$('wa').value=S.wa||'';$('cx').onchange=()=>{S.cx=+$('cx').value;sv();upd()};$('wa').oninput=e=>{S.wa=e.target.value.replace(/\D/g,'');sv()};
+$('gc').onclick=()=>{const j=JSON.stringify({v:VER,ov:S.ov,cu:S.cu,off:S.off,sc:S.sc,cx:S.cx==null?1:S.cx,wa:S.wa||''});$('cj').value=j;try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([j],{type:'application/json'}));a.download='fenix-catalogo.json';a.click()}catch(e){}cp(j,$('cj'))};
+fetch('fenix-catalogo.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.ov){CAT={ov:{},cu:[],off:{},sc:{},...j};applyMode();build();upd()}}).catch(()=>{});
+fillD();cd();
+applyMode();build();fillF();upd();
+setTimeout(()=>{$('sp').style.opacity=0;setTimeout(()=>$('sp').remove(),400)},700);
+</script></body></html>
